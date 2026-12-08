@@ -1,38 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="196" viewBox="0 0 860 196" role="img" aria-label="Daniel Luca — Local-first AI tools and decentralized AI">
-  <!-- Native GitHub canvas -->
-  <rect x="0" y="0" width="860" height="196" fill="#0d1117"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="226" viewBox="0 0 860 226" role="img" aria-label="Daniel Luca — Local-first AI tools and decentralized AI">
+  <defs>
+    <clipPath id="art-clip-dark">
+      <rect x="536" y="42" width="322" height="176"/>
+    </clipPath>
+  </defs>
 
-  <!-- Top architectural rule + warm orange registration mark -->
+  <!-- Native GitHub canvas -->
+  <rect x="0" y="0" width="860" height="226" fill="#0d1117"/>
+
+  <!-- Top architectural rule + warm orange registration bar -->
   <rect x="2" y="2" width="856" height="1.5" fill="#30363d"/>
-  <rect x="2" y="1" width="48" height="3.5" fill="#ff5a1f"/>
+  <rect x="2" y="1" width="52" height="3.5" fill="#ff5a1f"/>
 
   <!-- Metadata strip -->
   <rect x="2" y="20" width="7" height="7" fill="#ff5a1f"/>
   <text x="17" y="27" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#8b949e">CLEANUNICORN</text>
-  <text x="576" y="27" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="500" letter-spacing="1.2" fill="#8b949e">EDEN BLOCK</text>
+  <text x="556" y="27" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="500" letter-spacing="1.2" fill="#8b949e">EDEN BLOCK</text>
   <text x="856" y="27" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="500" letter-spacing="1.2" fill="#8b949e">EST. 2017</text>
 
   <!-- Primary horizontal & vertical Swiss grid rules -->
   <line x1="2" y1="42" x2="858" y2="42" stroke="#30363d" stroke-width="1"/>
-  <line x1="556" y1="42" x2="556" y2="190" stroke="#30363d" stroke-width="1"/>
+  <line x1="536" y1="42" x2="536" y2="218" stroke="#30363d" stroke-width="1"/>
 
-  <!-- Left 2/3: Typographic masthead -->
-  <text x="2" y="116" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.8" fill="#f0f6fc">Daniel Luca</text>
-  <text x="4" y="148" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="500" fill="#c9d1d9">Local-first AI tools &amp; decentralized AI.</text>
-  <text x="4" y="171" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e">Tech Partner at Eden Block · Technical diligence &amp; sourcing for deep-tech</text>
+  <!-- Left column: Typographic masthead -->
+  <text x="2" y="114" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-2" fill="#f0f6fc">Daniel Luca</text>
+  <text x="4" y="146" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="500" fill="#c9d1d9">Local-first AI tools &amp; decentralized AI.</text>
+  <text x="4" y="168" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="400" fill="#8b949e">Tech Partner at Eden Block · Technical diligence for deep-tech</text>
 
-  <!-- Right 1/3: Colophon metadata -->
-  <text x="576" y="65" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#ff5a1f">FOCUS</text>
-  <text x="576" y="82" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#f0f6fc">Agents · Local LLMs · Verifiable AI</text>
-  <line x1="576" y1="94" x2="858" y2="94" stroke="#21262d" stroke-width="1"/>
+  <!-- Left bottom architectural metadata strip -->
+  <line x1="2" y1="186" x2="516" y2="186" stroke="#21262d" stroke-width="1"/>
+  <text x="4" y="205" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#ff5a1f">STACK</text>
+  <text x="52" y="205" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#c9d1d9">Python · Go · TypeScript</text>
+  <text x="266" y="205" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#ff5a1f">ROOTS</text>
+  <text x="314" y="205" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#c9d1d9">Ethereum Security (2017)</text>
 
-  <text x="576" y="114" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#ff5a1f">STACK</text>
-  <text x="576" y="131" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#f0f6fc">Python · Go · TypeScript</text>
-  <line x1="576" y1="143" x2="858" y2="143" stroke="#21262d" stroke-width="1"/>
+  <!-- Right column: Swiss geometric poster composition -->
+  <g clip-path="url(#art-clip-dark)">
+    <!-- Subtle modular background panel -->
+    <rect x="537" y="43" width="321" height="174" fill="#161b22" opacity="0.55"/>
 
-  <text x="576" y="163" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8" fill="#ff5a1f">ROOTS</text>
-  <text x="576" y="180" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#f0f6fc">Ethereum Security · Since 2017</text>
+    <!-- Swiss grid subdivisions -->
+    <line x1="644" y1="42" x2="644" y2="218" stroke="#21262d" stroke-width="1"/>
+    <line x1="751" y1="42" x2="751" y2="218" stroke="#21262d" stroke-width="1"/>
+    <line x1="536" y1="130" x2="858" y2="130" stroke="#21262d" stroke-width="1"/>
+
+    <!-- Concentric Müller-Brockmann arcs anchored at bottom-right -->
+    <circle cx="858" cy="218" r="246" fill="none" stroke="#30363d" stroke-width="1"/>
+    <circle cx="858" cy="218" r="196" fill="none" stroke="#30363d" stroke-width="1"/>
+    <circle cx="858" cy="218" r="146" fill="none" stroke="#f0f6fc" stroke-width="1.2" opacity="0.35"/>
+    <circle cx="858" cy="218" r="96" fill="none" stroke="#ff5a1f" stroke-width="1.5" opacity="0.85"/>
+
+    <!-- Solid geometric accent forms -->
+    <circle cx="751" cy="130" r="28" fill="#ff5a1f"/>
+    <circle cx="751" cy="130" r="10" fill="#0d1117"/>
+    <rect x="556" y="62" width="68" height="8" fill="#f0f6fc"/>
+    <rect x="556" y="76" width="44" height="4" fill="#8b949e" opacity="0.7"/>
+    <rect x="556" y="86" width="26" height="4" fill="#ff5a1f"/>
+
+    <!-- Geometric coordinate block bottom-left of art panel -->
+    <rect x="556" y="148" width="10" height="10" fill="none" stroke="#f0f6fc" stroke-width="1.2"/>
+    <rect x="572" y="148" width="10" height="10" fill="#ff5a1f"/>
+    <rect x="588" y="148" width="10" height="10" fill="none" stroke="#30363d" stroke-width="1.2"/>
+
+    <text x="556" y="182" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" letter-spacing="1.6" fill="#8b949e">LOCAL-FIRST</text>
+    <text x="556" y="197" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" letter-spacing="1.6" fill="#8b949e">VERIFIABLE AI</text>
+  </g>
 
   <!-- Bottom rule -->
-  <line x1="2" y1="190" x2="858" y2="190" stroke="#30363d" stroke-width="1"/>
+  <line x1="2" y1="218" x2="858" y2="218" stroke="#30363d" stroke-width="1"/>
 </svg>

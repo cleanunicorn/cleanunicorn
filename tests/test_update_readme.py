@@ -37,8 +37,10 @@ class UpdateReadmeTests(unittest.TestCase):
             RepoItem("cleanunicorn/drove", "drove", "https://github.com/cleanunicorn/drove", "GGUF model manager", "Python", 0, "2026-12-07T08:00:00Z"),
         ]
         rendered = render_recent_list(repos)
-        self.assertIn("- [**earheart-hq/earheart**](https://github.com/earheart-hq/earheart) — Local voice dictation · `JavaScript` · ★ 35 · *2026-12-08*", rendered)
-        self.assertIn("- [**drove**](https://github.com/cleanunicorn/drove) — GGUF model manager · `Python` · *2026-12-07*", rendered)
+        self.assertIn("- [**earheart-hq/earheart**](https://github.com/earheart-hq/earheart) — Local voice dictation · `JavaScript` · ★ 35", rendered)
+        self.assertIn("- [**drove**](https://github.com/cleanunicorn/drove) — GGUF model manager · `Python`", rendered)
+        self.assertNotIn("2026-12-08", rendered)
+        self.assertNotIn("2026-12-07", rendered)
 
     def test_replace_section_preserves_surrounding_content(self) -> None:
         doc = f"# Title\n\n{START_MARKER}\nold\n{END_MARKER}\n\nFooter\n"
@@ -72,7 +74,22 @@ class GenerateAssetsTests(unittest.TestCase):
             names = sorted(p.name for p in out)
             self.assertEqual(
                 names,
-                ["divider-dark.svg", "divider-light.svg", "hero-dark.svg", "hero-light.svg"],
+                [
+                    "divider-dark.svg",
+                    "divider-light.svg",
+                    "hero-dark.svg",
+                    "hero-light.svg",
+                    "section-building-dark.svg",
+                    "section-building-light.svg",
+                    "section-investing-dark.svg",
+                    "section-investing-light.svg",
+                    "section-recent-dark.svg",
+                    "section-recent-light.svg",
+                    "section-security-dark.svg",
+                    "section-security-light.svg",
+                    "thesis-dark.svg",
+                    "thesis-light.svg",
+                ],
             )
             for path in out:
                 text = path.read_text(encoding="utf-8")

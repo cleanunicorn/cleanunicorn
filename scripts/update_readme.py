@@ -49,10 +49,6 @@ class RepoItem:
     is_fork: bool = False
     is_archived: bool = False
 
-    @property
-    def pushed_date(self) -> str:
-        return self.pushed_at[:10] if self.pushed_at else "—"
-
 
 def _github_get_json(url: str, token: str | None = None) -> object:
     headers = {
@@ -161,9 +157,8 @@ def render_recent_list(repos: list[RepoItem], owner: str = DEFAULT_USERNAME) -> 
             meta.append(f"`{repo.language}`")
         if repo.stars > 0:
             meta.append(f"★ {repo.stars}")
-        meta.append(f"*{repo.pushed_date}*")
-        meta_str = " · ".join(meta)
-        lines.append(f"- [**{display_name}**]({repo.html_url}) — {desc} · {meta_str}")
+        suffix = f" · {' · '.join(meta)}" if meta else ""
+        lines.append(f"- [**{display_name}**]({repo.html_url}) — {desc}{suffix}")
 
     return "\n".join(lines)
 
