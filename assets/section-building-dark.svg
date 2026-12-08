@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="38" viewBox="0 0 860 38" role="img" aria-label="01 WHAT I&#x27;M BUILDING">
-  <rect x="0" y="0" width="860" height="38" fill="#0d1117"/>
-  <rect x="2" y="11" width="6" height="6" fill="#ff5a1f"/>
-  <text x="16" y="18" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#ff5a1f">01</text>
-  <text x="44" y="18" font-family="'Helvetica Neue', Helvetica, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.4" fill="#f0f6fc">WHAT I&#x27;M BUILDING</text>
-  <text x="856" y="18" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="500" letter-spacing="1.4" fill="#8b949e">AGENTS &amp; LOCAL INFERENCE</text>
-  <line x1="2" y1="30" x2="858" y2="30" stroke="#30363d" stroke-width="1"/>
-  <rect x="2" y="29" width="32" height="2" fill="#ff5a1f"/>
-</svg>

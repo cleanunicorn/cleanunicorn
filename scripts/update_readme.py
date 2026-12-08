@@ -152,15 +152,14 @@ def render_recent_list(repos: list[RepoItem], owner: str = DEFAULT_USERNAME) -> 
             else repo.full_name
         )
         desc = _truncate(repo.description) if repo.description else "—"
-        meta: list[str] = []
+        meta = [desc]
         if repo.language != "—":
-            meta.append(f"`{repo.language}`")
+            meta.append(repo.language)
         if repo.stars > 0:
             meta.append(f"★ {repo.stars}")
-        suffix = f" · {' · '.join(meta)}" if meta else ""
-        lines.append(f"- [**{display_name}**]({repo.html_url}) — {desc}{suffix}")
+        lines.append(f"**[{display_name}]({repo.html_url})**<br>\n{' · '.join(meta)}")
 
-    return "\n".join(lines)
+    return "\n\n".join(lines)
 
 
 def replace_section(content: str, new_body: str) -> str:
