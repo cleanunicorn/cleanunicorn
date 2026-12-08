@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import tempfile
 import unittest
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from scripts.generate_assets import generate_all
@@ -45,6 +46,12 @@ class UpdateReadmeTests(unittest.TestCase):
         updated = replace_section(doc, "new-table")
         self.assertEqual(updated, f"# Title\n\n{START_MARKER}\nnew-table\n{END_MARKER}\n\nFooter\n")
 
+    def test_replace_section_handles_backslashes_literally(self) -> None:
+        doc = f"{START_MARKER}\nold\n{END_MARKER}\n"
+        body = r"path C:\new\1\g<1> stays literal"
+        updated = replace_section(doc, body)
+        self.assertEqual(updated, f"{START_MARKER}\n{body}\n{END_MARKER}\n")
+
     def test_replace_section_raises_without_markers(self) -> None:
         with self.assertRaises(ValueError):
             replace_section("# No markers here", "new-table")
@@ -72,6 +79,8 @@ class GenerateAssetsTests(unittest.TestCase):
                 text = path.read_text(encoding="utf-8")
                 self.assertTrue(text.startswith("<svg "))
                 self.assertIn("</svg>", text)
+                root = ET.fromstring(text)
+                self.assertTrue(root.tag.endswith("svg"))
 
 
 if __name__ == "__main__":

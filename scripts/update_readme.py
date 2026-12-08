@@ -178,7 +178,7 @@ def replace_section(content: str, new_body: str) -> str:
     )
     if not pattern.search(content):
         raise ValueError(f"Markers {START_MARKER} / {END_MARKER} not found in README")
-    return pattern.sub(rf"\1{new_body}\2", content, count=1)
+    return pattern.sub(lambda m: f"{m.group(1)}{new_body}{m.group(2)}", content, count=1)
 
 
 def update_readme(
