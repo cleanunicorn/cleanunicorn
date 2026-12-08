@@ -152,12 +152,13 @@ def render_recent_list(repos: list[RepoItem], owner: str = DEFAULT_USERNAME) -> 
             else repo.full_name
         )
         desc = _truncate(repo.description) if repo.description else "—"
-        meta = [desc]
+        meta: list[str] = []
         if repo.language != "—":
-            meta.append(repo.language)
+            meta.append(f"`{repo.language}`")
         if repo.stars > 0:
             meta.append(f"★ {repo.stars}")
-        lines.append(f"**[{display_name}]({repo.html_url})**<br>\n{' · '.join(meta)}")
+        heading = " ".join([f"**[{display_name}]({repo.html_url})**", *meta])
+        lines.append(f"{heading}<br>\n{desc}")
 
     return "\n\n".join(lines)
 

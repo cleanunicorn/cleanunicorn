@@ -39,11 +39,11 @@ class UpdateReadmeTests(unittest.TestCase):
         rendered = render_recent_list(repos)
         self.assertEqual(
             rendered,
-            "**[earheart-hq/earheart](https://github.com/earheart-hq/earheart)**<br>\n"
-            "Local voice dictation · JavaScript · ★ 35\n"
+            "**[earheart-hq/earheart](https://github.com/earheart-hq/earheart)** `JavaScript` ★ 35<br>\n"
+            "Local voice dictation\n"
             "\n"
-            "**[drove](https://github.com/cleanunicorn/drove)**<br>\n"
-            "GGUF model manager · Python",
+            "**[drove](https://github.com/cleanunicorn/drove)** `Python`<br>\n"
+            "GGUF model manager",
         )
         self.assertNotIn("2026-12-08", rendered)
         self.assertNotIn("2026-12-07", rendered)
@@ -80,11 +80,14 @@ class GenerateAssetsTests(unittest.TestCase):
             names = sorted(p.name for p in out)
             self.assertEqual(
                 names,
-                [
-                    f"{stem}-{theme}.svg"
-                    for stem in ["01-building", "02-recent", "03-security", "04-investing", "05-elsewhere", "masthead"]
-                    for theme in ["dark", "light"]
-                ],
+                sorted(
+                    [
+                        f"{stem}-{theme}.svg"
+                        for stem in ["01-building", "02-recent", "03-security", "04-investing", "05-elsewhere", "investing", "masthead"]
+                        for theme in ["dark", "light"]
+                    ]
+                    + ["link-blog.svg", "link-edenblock.svg", "link-twitch.svg", "link-x.svg"]
+                ),
             )
             for path in out:
                 text = path.read_text(encoding="utf-8")

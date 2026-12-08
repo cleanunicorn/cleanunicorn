@@ -18,31 +18,31 @@ Tech Partner at [Eden Block](https://edenblock.com), leading technical diligence
 
 ### Agents and orchestration
 
-**[earheart](https://github.com/earheart-hq/earheart)**<br>
-Talk to your coding agents by voice. Press a hotkey, speak, and the prompt lands in Claude Code, Codex, or Cursor. Fully local (Parakeet + Gemma), also on [Android](https://github.com/cleanunicorn/earheart-android). · JavaScript · Kotlin
+**[earheart](https://github.com/earheart-hq/earheart)** `JavaScript` `Kotlin`<br>
+Talk to your coding agents by voice. Press a hotkey, speak, and the prompt lands in Claude Code, Codex, or Cursor. Fully local (Parakeet + Gemma), also on [Android](https://github.com/cleanunicorn/earheart-android).
 
-**[dispatch](https://github.com/cleanunicorn/dispatch)**<br>
-Orchestrate Claude Code agents from Slack. One Go binary runs sessions locally, in Docker, or over SSH, surviving restarts. · Go
+**[dispatch](https://github.com/cleanunicorn/dispatch)** `Go`<br>
+Orchestrate Claude Code agents from Slack. One Go binary runs sessions locally, in Docker, or over SSH, surviving restarts.
 
-**[agents-library](https://github.com/cleanunicorn/agents-library)**<br>
-Single-purpose coding agents and skills that work with any stack, installable as a Claude Code plugin. · Python
+**[agents-library](https://github.com/cleanunicorn/agents-library)** `Python`<br>
+Single-purpose coding agents and skills that work with any stack, installable as a Claude Code plugin.
 
-**[bb-plugin-chief-of-staff](https://github.com/cleanunicorn/bb-plugin-chief-of-staff)**<br>
-A [bb](https://getbb.app) plugin that moves GitHub issues through a workflow you design and shows where each agent is. · TypeScript
+**[bb-plugin-chief-of-staff](https://github.com/cleanunicorn/bb-plugin-chief-of-staff)** `TypeScript`<br>
+A [bb](https://getbb.app) plugin that moves GitHub issues through a workflow you design and shows where each agent is.
 
-**[bb-plugin-power-mode](https://github.com/cleanunicorn/bb-plugin-power-mode)**<br>
-Power Mode for [bb](https://getbb.app): particles, combos, themes, achievements, and agent hype while you type. · TypeScript
+**[bb-plugin-power-mode](https://github.com/cleanunicorn/bb-plugin-power-mode)** `TypeScript`<br>
+Power Mode for [bb](https://getbb.app): particles, combos, themes, achievements, and agent hype while you type.
 
 ### Local inference
 
-**[drove](https://github.com/cleanunicorn/drove)**<br>
-GGUF model manager for `llama.cpp` that loads models on demand behind an OpenAI-compatible proxy. · Python
+**[drove](https://github.com/cleanunicorn/drove)** `Python`<br>
+GGUF model manager for `llama.cpp` that loads models on demand behind an OpenAI-compatible proxy.
 
-**[output-stability](https://github.com/cleanunicorn/output-stability)**<br>
-Reproducible experiments on how repeatable local LLM output is across `llama-server` runs and reasoning modes. · Python
+**[output-stability](https://github.com/cleanunicorn/output-stability)** `Python`<br>
+Reproducible experiments on how repeatable local LLM output is across `llama-server` runs and reasoning modes.
 
-**[quill](https://github.com/cleanunicorn/quill)**<br>
-Command-line transcription for audio files, YouTube videos, and podcasts using `faster-whisper`. · Python
+**[quill](https://github.com/cleanunicorn/quill)** `Python`<br>
+Command-line transcription for audio files, YouTube videos, and podcasts using `faster-whisper`.
 
 Mostly Python (FastAPI, asyncio, uv), Go, and TypeScript.
 
@@ -56,23 +56,23 @@ Mostly Python (FastAPI, asyncio, uv), Go, and TypeScript.
 </h2>
 
 <!-- RECENT_ACTIVITY:START -->
-**[drove](https://github.com/cleanunicorn/drove)**<br>
-GGUF model manager based on llama.cpp · Python · ★ 8
+**[drove](https://github.com/cleanunicorn/drove)** `Python` ★ 8<br>
+GGUF model manager based on llama.cpp
 
-**[earheart-hq/earheart](https://github.com/earheart-hq/earheart)**<br>
-Talk to your coding agents — press a hotkey, speak your prompt, and it lands in Claude… · JavaScript · ★ 35
+**[earheart-hq/earheart](https://github.com/earheart-hq/earheart)** `JavaScript` ★ 35<br>
+Talk to your coding agents — press a hotkey, speak your prompt, and it lands in Claude…
 
-**[bb-plugin-chief-of-staff](https://github.com/cleanunicorn/bb-plugin-chief-of-staff)**<br>
-bb plugin that moves GitHub issues through a custom agent workflow · TypeScript
+**[bb-plugin-chief-of-staff](https://github.com/cleanunicorn/bb-plugin-chief-of-staff)** `TypeScript`<br>
+bb plugin that moves GitHub issues through a custom agent workflow
 
-**[agents-library](https://github.com/cleanunicorn/agents-library)**<br>
-Personal list of skills of @cleanunicorn · Python · ★ 4
+**[agents-library](https://github.com/cleanunicorn/agents-library)** `Python` ★ 4<br>
+Personal list of skills of @cleanunicorn
 
-**[bb-plugin-power-mode](https://github.com/cleanunicorn/bb-plugin-power-mode)**<br>
-Power Mode for bb: particles, shake, combos, themes, achievements, and agent hype while… · TypeScript
+**[bb-plugin-power-mode](https://github.com/cleanunicorn/bb-plugin-power-mode)** `TypeScript`<br>
+Power Mode for bb: particles, shake, combos, themes, achievements, and agent hype while…
 
-**[bb-theme-blind](https://github.com/cleanunicorn/bb-theme-blind)**<br>
-A readable light and dark palette for bb, with default font sizes and a portable installer. · Python
+**[bb-theme-blind](https://github.com/cleanunicorn/bb-theme-blind)** `Python`<br>
+A readable light and dark palette for bb, with default font sizes and a portable installer.
 <!-- RECENT_ACTIVITY:END -->
 
 <br>
@@ -84,11 +84,11 @@ A readable light and dark palette for bb, with default font sizes and a portable
   </picture>
 </h2>
 
-**[theo](https://github.com/cleanunicorn/theo)**<br>
-Ethereum recon and exploitation tool. · ★ 347
+**[theo](https://github.com/cleanunicorn/theo)** ★ 347<br>
+Ethereum recon and exploitation tool.
 
-**[karl](https://github.com/cleanunicorn/karl)**<br>
-Watches newly deployed smart contracts and tests them for vulnerabilities with Mythril. Presented at DEF CON 2019. · ★ 321
+**[karl](https://github.com/cleanunicorn/karl)** ★ 321<br>
+Watches newly deployed smart contracts and tests them for vulnerabilities with Mythril. Presented at DEF CON 2019.
 
 <br>
 
@@ -99,11 +99,10 @@ Watches newly deployed smart contracts and tests them for vulnerabilities with M
   </picture>
 </h2>
 
-Verifiable compute<br>
-ZK proofs for model authentication<br>
-Proof-of-inference markets<br>
-Agentic payment infra<br>
-Local LLM inference
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/investing-dark.svg">
+  <img src="assets/investing-light.svg" width="100%" alt="Verifiable compute. ZK proofs for model authentication. Proof-of-inference markets. Agentic payment infra. Local LLM inference.">
+</picture>
 
 <br>
 
@@ -114,7 +113,7 @@ Local LLM inference
   </picture>
 </h2>
 
-[x.com/CleanUnicorn](https://x.com/CleanUnicorn)<br>
-[twitch.tv/cleanunicorn](https://twitch.tv/cleanunicorn)<br>
-[edenblock.com](https://edenblock.com)<br>
-[cleanunicorn.github.io](https://cleanunicorn.github.io)
+<a href="https://x.com/CleanUnicorn"><img src="assets/link-x.svg" height="48" alt="X: x.com/CleanUnicorn"></a>
+<a href="https://twitch.tv/cleanunicorn"><img src="assets/link-twitch.svg" height="48" alt="Twitch: twitch.tv/cleanunicorn"></a>
+<a href="https://edenblock.com"><img src="assets/link-edenblock.svg" height="48" alt="Eden Block: edenblock.com"></a>
+<a href="https://cleanunicorn.github.io"><img src="assets/link-blog.svg" height="48" alt="Blog: cleanunicorn.github.io"></a>
