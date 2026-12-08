@@ -37,8 +37,14 @@ class UpdateReadmeTests(unittest.TestCase):
             RepoItem("cleanunicorn/drove", "drove", "https://github.com/cleanunicorn/drove", "GGUF model manager", "Python", 0, "2026-12-07T08:00:00Z"),
         ]
         rendered = render_recent_list(repos)
-        self.assertIn("- [**earheart-hq/earheart**](https://github.com/earheart-hq/earheart) — Local voice dictation · `JavaScript` · ★ 35", rendered)
-        self.assertIn("- [**drove**](https://github.com/cleanunicorn/drove) — GGUF model manager · `Python`", rendered)
+        self.assertEqual(
+            rendered,
+            "**[earheart-hq/earheart](https://github.com/earheart-hq/earheart)**<br>\n"
+            "Local voice dictation · JavaScript · ★ 35\n"
+            "\n"
+            "**[drove](https://github.com/cleanunicorn/drove)**<br>\n"
+            "GGUF model manager · Python",
+        )
         self.assertNotIn("2026-12-08", rendered)
         self.assertNotIn("2026-12-07", rendered)
 
@@ -75,20 +81,9 @@ class GenerateAssetsTests(unittest.TestCase):
             self.assertEqual(
                 names,
                 [
-                    "divider-dark.svg",
-                    "divider-light.svg",
-                    "hero-dark.svg",
-                    "hero-light.svg",
-                    "section-building-dark.svg",
-                    "section-building-light.svg",
-                    "section-investing-dark.svg",
-                    "section-investing-light.svg",
-                    "section-recent-dark.svg",
-                    "section-recent-light.svg",
-                    "section-security-dark.svg",
-                    "section-security-light.svg",
-                    "thesis-dark.svg",
-                    "thesis-light.svg",
+                    f"{stem}-{theme}.svg"
+                    for stem in ["01-building", "02-recent", "03-security", "04-investing", "05-elsewhere", "masthead"]
+                    for theme in ["dark", "light"]
                 ],
             )
             for path in out:
