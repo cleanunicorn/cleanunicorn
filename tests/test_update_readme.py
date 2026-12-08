@@ -12,7 +12,7 @@ from scripts.update_readme import (
     END_MARKER,
     START_MARKER,
     RepoItem,
-    render_recent_table,
+    render_recent_list,
     replace_section,
     select_recent_repos,
 )
@@ -31,15 +31,14 @@ class UpdateReadmeTests(unittest.TestCase):
         selected = select_recent_repos(repos, limit=6)
         self.assertEqual([r.full_name for r in selected], ["earheart-hq/earheart", "cleanunicorn/drove"])
 
-    def test_render_recent_table_formats_owner_and_org_repos(self) -> None:
+    def test_render_recent_list_formats_owner_and_org_repos(self) -> None:
         repos = [
-            RepoItem("earheart-hq/earheart", "earheart", "https://github.com/earheart-hq/earheart", "Voice dictation | local", "JavaScript", 35, "2026-12-08T09:46:27Z"),
+            RepoItem("earheart-hq/earheart", "earheart", "https://github.com/earheart-hq/earheart", "Local voice dictation", "JavaScript", 35, "2026-12-08T09:46:27Z"),
             RepoItem("cleanunicorn/drove", "drove", "https://github.com/cleanunicorn/drove", "GGUF model manager", "Python", 0, "2026-12-07T08:00:00Z"),
         ]
-        table = render_recent_table(repos)
-        self.assertIn("[**earheart-hq/earheart**](https://github.com/earheart-hq/earheart) `★ 35`", table)
-        self.assertIn("Voice dictation \\| local", table)
-        self.assertIn("[**drove**](https://github.com/cleanunicorn/drove) | GGUF model manager | `Python` | `2026-12-07`", table)
+        rendered = render_recent_list(repos)
+        self.assertIn("- [**earheart-hq/earheart**](https://github.com/earheart-hq/earheart) — Local voice dictation · `JavaScript` · ★ 35 · *2026-12-08*", rendered)
+        self.assertIn("- [**drove**](https://github.com/cleanunicorn/drove) — GGUF model manager · `Python` · *2026-12-07*", rendered)
 
     def test_replace_section_preserves_surrounding_content(self) -> None:
         doc = f"# Title\n\n{START_MARKER}\nold\n{END_MARKER}\n\nFooter\n"
@@ -56,14 +55,14 @@ class UpdateReadmeTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             replace_section("# No markers here", "new-table")
 
-    def test_render_recent_table_truncates_on_word_boundary(self) -> None:
+    def test_render_recent_list_truncates_on_word_boundary(self) -> None:
         long_desc = "A " + " ".join(["word"] * 30)
         repos = [
             RepoItem("cleanunicorn/demo", "demo", "https://github.com/cleanunicorn/demo", long_desc, "Python", 1, "2026-12-08T00:00:00Z"),
         ]
-        table = render_recent_table(repos)
-        self.assertIn("word…", table)
-        self.assertNotIn("wor…", table)
+        rendered = render_recent_list(repos)
+        self.assertIn("word…", rendered)
+        self.assertNotIn("wor…", rendered)
 
 
 class GenerateAssetsTests(unittest.TestCase):

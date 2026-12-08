@@ -134,10 +134,6 @@ def select_recent_repos(
     return eligible[:limit]
 
 
-def _escape_cell(text: str) -> str:
-    return text.replace("|", "\\|").replace("\n", " ").strip()
-
-
 def _truncate(text: str, max_len: int = 92) -> str:
     cleaned = " ".join(text.split())
     if len(cleaned) <= max_len:
@@ -148,25 +144,26 @@ def _truncate(text: str, max_len: int = 92) -> str:
     return cut.rstrip(" ,.;:-—") + "…"
 
 
-def render_recent_table(repos: list[RepoItem], owner: str = DEFAULT_USERNAME) -> str:
+def render_recent_list(repos: list[RepoItem], owner: str = DEFAULT_USERNAME) -> str:
     if not repos:
         return "_No recent public activity found._"
 
-    lines = [
-        "| Repository | Focus | Stack | Updated |",
-        "| :--- | :--- | :--- | :--- |",
-    ]
+    lines: list[str] = []
     for repo in repos:
         display_name = (
             repo.name
             if repo.full_name.lower().startswith(f"{owner.lower()}/")
             else repo.full_name
         )
-        star_suffix = f" `★ {repo.stars}`" if repo.stars > 0 else ""
-        repo_cell = f"[**{display_name}**]({repo.html_url}){star_suffix}"
-        desc_cell = _escape_cell(_truncate(repo.description)) if repo.description else "—"
-        lang_cell = f"`{_escape_cell(repo.language)}`" if repo.language != "—" else "—"
-        lines.append(f"| {repo_cell} | {desc_cell} | {lang_cell} | `{repo.pushed_date}` |")
+        desc = _truncate(repo.description) if repo.description else "—"
+        meta: list[str] = []
+        if repo.language != "—":
+            meta.append(f"`{repo.language}`")
+        if repo.stars > 0:
+            meta.append(f"★ {repo.stars}")
+        meta.append(f"*{repo.pushed_date}*")
+        meta_str = " · ".join(meta)
+        lines.append(f"- [**{display_name}**]({repo.html_url}) — {desc} · {meta_str}")
 
     return "\n".join(lines)
 
@@ -190,10 +187,10 @@ def update_readme(
 ) -> bool:
     repos = fetch_repos(username=username, token=token)
     selected = select_recent_repos(repos, limit=limit)
-    table = render_recent_table(selected, owner=username)
+    rendered = render_recent_list(selected, owner=username)
 
     current = readme_path.read_text(encoding="utf-8")
-    updated = replace_section(current, table)
+    updated = replace_section(current, rendered)
 
     if updated == current:
         return False
