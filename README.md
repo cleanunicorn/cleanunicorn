@@ -8,7 +8,13 @@
 
 I build local-first AI tools and invest in decentralized AI. By day I'm Tech Partner at [Eden Block](https://edenblock.com), leading technical diligence and sourcing for blockchain and deep-tech. Before that I audited Ethereum smart contracts, starting in 2017.
 
-### What I'm building
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-building-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-building-light.svg">
+  <img alt="01 What I'm building" src="./assets/section-building-light.svg" width="100%">
+</picture>
 
 **Agents & orchestration**
 
@@ -26,27 +32,49 @@ I build local-first AI tools and invest in decentralized AI. By day I'm Tech Par
 
 <sub>Mostly Python (FastAPI, asyncio, uv), Go, and TypeScript.</sub>
 
-### Recently active
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-recent-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-recent-light.svg">
+  <img alt="02 Recently active" src="./assets/section-recent-light.svg" width="100%">
+</picture>
 
 <!-- RECENT_ACTIVITY:START -->
-- [**drove**](https://github.com/cleanunicorn/drove) — GGUF model manager based on llama.cpp · `Python` · ★ 8 · *2026-12-08*
-- [**earheart-hq/earheart**](https://github.com/earheart-hq/earheart) — Talk to your coding agents — press a hotkey, speak your prompt, and it lands in Claude… · `JavaScript` · ★ 35 · *2026-12-08*
-- [**bb-plugin-chief-of-staff**](https://github.com/cleanunicorn/bb-plugin-chief-of-staff) — bb plugin that moves GitHub issues through a custom agent workflow · `TypeScript` · *2026-12-06*
-- [**agents-library**](https://github.com/cleanunicorn/agents-library) — Personal list of skills of @cleanunicorn · `Python` · ★ 4 · *2026-12-05*
-- [**bb-plugin-power-mode**](https://github.com/cleanunicorn/bb-plugin-power-mode) — Power Mode for bb: particles, shake, combos, themes, achievements, and agent hype while… · `TypeScript` · *2026-11-19*
-- [**bb-theme-blind**](https://github.com/cleanunicorn/bb-theme-blind) — A readable light and dark palette for bb, with default font sizes and a portable installer. · `Python` · *2026-11-14*
+- [**drove**](https://github.com/cleanunicorn/drove) — GGUF model manager based on llama.cpp · `Python` · ★ 8
+- [**earheart-hq/earheart**](https://github.com/earheart-hq/earheart) — Talk to your coding agents — press a hotkey, speak your prompt, and it lands in Claude… · `JavaScript` · ★ 35
+- [**bb-plugin-chief-of-staff**](https://github.com/cleanunicorn/bb-plugin-chief-of-staff) — bb plugin that moves GitHub issues through a custom agent workflow · `TypeScript`
+- [**agents-library**](https://github.com/cleanunicorn/agents-library) — Personal list of skills of @cleanunicorn · `Python` · ★ 4
+- [**bb-plugin-power-mode**](https://github.com/cleanunicorn/bb-plugin-power-mode) — Power Mode for bb: particles, shake, combos, themes, achievements, and agent hype while… · `TypeScript`
+- [**bb-theme-blind**](https://github.com/cleanunicorn/bb-theme-blind) — A readable light and dark palette for bb, with default font sizes and a portable installer. · `Python`
 <!-- RECENT_ACTIVITY:END -->
 
-<sub>Auto-updated daily via [GitHub Actions](.github/workflows/update-profile.yml).</sub>
+<br />
 
-### From the security days
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-security-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-security-light.svg">
+  <img alt="03 From the security days" src="./assets/section-security-light.svg" width="100%">
+</picture>
 
 - [**theo**](https://github.com/cleanunicorn/theo) — Ethereum recon and exploitation tool. · ★ 347
 - [**karl**](https://github.com/cleanunicorn/karl) — Watches newly deployed smart contracts and tests them for vulnerabilities with Mythril. Presented at DEF CON 2019. · ★ 321
 
-### What I'm investing in
+<br />
 
-Verifiable compute · ZK proofs for model authentication · proof-of-inference markets · agentic payment infra · local LLM inference.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/section-investing-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/section-investing-light.svg">
+  <img alt="04 What I'm investing in" src="./assets/section-investing-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/thesis-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/thesis-light.svg">
+  <img alt="Investing thesis: Verifiable compute, ZK proofs for model authentication, proof-of-inference markets, agentic payment infra, and local LLM inference" src="./assets/thesis-light.svg" width="100%">
+</picture>
+
+<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
