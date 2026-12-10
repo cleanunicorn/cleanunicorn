@@ -56,11 +56,11 @@ Mostly Python (FastAPI, asyncio, uv), Go, and TypeScript.
 </h2>
 
 <!-- RECENT_ACTIVITY:START -->
-**[earheart-hq/earheart](https://github.com/earheart-hq/earheart)** `JavaScript` ★ 35<br>
-Talk to your coding agents — press a hotkey, speak your prompt, and it lands in Claude…
-
 **[drove](https://github.com/cleanunicorn/drove)** `Python` ★ 8<br>
 GGUF model manager based on llama.cpp
+
+**[earheart-hq/earheart](https://github.com/earheart-hq/earheart)** `JavaScript` ★ 35<br>
+Talk to your coding agents — press a hotkey, speak your prompt, and it lands in Claude…
 
 **[bb-plugin-chief-of-staff](https://github.com/cleanunicorn/bb-plugin-chief-of-staff)** `TypeScript`<br>
 bb plugin that moves GitHub issues through a custom agent workflow
