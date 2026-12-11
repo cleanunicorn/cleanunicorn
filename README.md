@@ -56,7 +56,7 @@ Mostly Python (FastAPI, asyncio, uv), Go, and TypeScript.
 </h2>
 
 <!-- RECENT_ACTIVITY:START -->
-**[drove](https://github.com/cleanunicorn/drove)** `Python` ★ 8<br>
+**[drove](https://github.com/cleanunicorn/drove)** `Python` ★ 9<br>
 GGUF model manager based on llama.cpp
 
 **[earheart-hq/earheart](https://github.com/earheart-hq/earheart)** `JavaScript` ★ 35<br>
