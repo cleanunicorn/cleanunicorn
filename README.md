@@ -59,6 +59,9 @@ Mostly Python (FastAPI, asyncio, uv), Go, and TypeScript.
 **[drove](https://github.com/cleanunicorn/drove)** `Python` ★ 9<br>
 GGUF model manager based on llama.cpp
 
+**[bb-plugin-power-mode](https://github.com/cleanunicorn/bb-plugin-power-mode)** `TypeScript`<br>
+Power Mode for bb: particles, shake, combos, themes, achievements, and agent hype while…
+
 **[earheart-hq/earheart](https://github.com/earheart-hq/earheart)** `JavaScript` ★ 35<br>
 Talk to your coding agents — press a hotkey, speak your prompt, and it lands in Claude…
 
@@ -67,9 +70,6 @@ bb plugin that moves GitHub issues through a custom agent workflow
 
 **[agents-library](https://github.com/cleanunicorn/agents-library)** `Python` ★ 4<br>
 Personal list of skills of @cleanunicorn
-
-**[bb-plugin-power-mode](https://github.com/cleanunicorn/bb-plugin-power-mode)** `TypeScript`<br>
-Power Mode for bb: particles, shake, combos, themes, achievements, and agent hype while…
 
 **[bb-theme-blind](https://github.com/cleanunicorn/bb-theme-blind)** `Python`<br>
 A readable light and dark palette for bb, with default font sizes and a portable installer.
