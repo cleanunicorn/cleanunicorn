@@ -56,8 +56,8 @@ Mostly Python (FastAPI, asyncio, uv), Go, and TypeScript.
 </h2>
 
 <!-- RECENT_ACTIVITY:START -->
-**[drove](https://github.com/cleanunicorn/drove)** `Python` ★ 10<br>
-GGUF model manager based on llama.cpp
+**[drove](https://github.com/cleanunicorn/drove)** `Python` ★ 11<br>
+Local AI model runner and terminal agent harness. One OpenAI-compatible endpoint for…
 
 **[bb-plugin-chief-of-staff](https://github.com/cleanunicorn/bb-plugin-chief-of-staff)** `TypeScript`<br>
 bb plugin that moves GitHub issues through a custom agent workflow
